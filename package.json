@@ -1,0 +1,13 @@
+{
+  "name": "backendcatalogoproductos",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "Nazar Ignacio",
+  "license": "MIT",
+  "type": "module",
+  "description": "Backend de catalogo de productos de una cafeteria"
+}
