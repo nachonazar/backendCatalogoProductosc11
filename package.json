@@ -9,5 +9,11 @@
   "author": "Nazar Ignacio",
   "license": "MIT",
   "type": "module",
-  "description": "Backend de catalogo de productos de una cafeteria"
+  "description": "Backend de catalogo de productos de una cafeteria",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "mongoose": "^8.18.0",
+    "morgan": "^1.10.1"
+  }
 }
