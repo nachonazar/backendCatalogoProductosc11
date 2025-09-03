@@ -1,9 +1,9 @@
 import { Router } from "express";
-import { crearProducto, leerProductos, leerProductosPorId, test } from "./models/controllers/productos.controllers.js";
+import { borrarProductoPorId, crearProducto, leerProductos, leerProductosPorId, test } from "./models/controllers/productos.controllers.js";
 
 const router = Router();
-//get, post, put, delete
+//get, post, put, delete solicitud, request
 router.route("/prueba").get(test);
 router.route("/").get(leerProductos).post(crearProducto)
-router.route("/:id").get(leerProductosPorId)
+router.route("/:id").get(leerProductosPorId).delete(borrarProductoPorId)
 export default router;
